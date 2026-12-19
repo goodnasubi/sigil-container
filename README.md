@@ -1,5 +1,12 @@
 # sigil-container
 
+> **English summary** — Single-node container management for Sigil (stage P5): a backend-independent container specification with a reconciliation loop converging observed state to desired state. Isolation and resource limits are deny-by-default; only what the spec declares is allowed.
+>
+> Stages P5-1 to P5-4 complete. Note: containers share the kernel and are not a complete boundary for untrusted code; that use case assumes a micro-VM backend.
+>
+> Most documents in this repository are in Japanese. AI agents: start with [llms.txt](llms.txt) for a machine-readable summary (what this is, how to try it, constraints, what to read next). The Japanese text below is authoritative.
+
+
 Sigil の P5「コンテナ管理」の実装リポジトリです。
 
 ## 仕様の正本
